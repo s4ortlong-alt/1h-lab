@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430 \u0421\u043F\u0438\u0440\u0438\u0434\u043E\u043D\u043E\u0432\u0430\\source\\repos\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\1h lab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32059F92-B883-4487-BE8B-06263E8AECC7}|1h lab.AppHost\\Core.csproj|c:\\users\\\u0430\u0440\u0438\u043D\u0430 \u0441\u043F\u0438\u0440\u0438\u0434\u043E\u043D\u043E\u0432\u0430\\source\\repos\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\1h lab\\1h lab.apphost\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32059F92-B883-4487-BE8B-06263E8AECC7}|1h lab.AppHost\\Core.csproj|solutionrelative:1h lab.apphost\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32059F92-B883-4487-BE8B-06263E8AECC7}|1h lab.AppHost\\Core.csproj|c:\\users\\\u0430\u0440\u0438\u043D\u0430 \u0441\u043F\u0438\u0440\u0438\u0434\u043E\u043D\u043E\u0432\u0430\\source\\repos\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\1h lab\\1h lab.apphost\\functions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32059F92-B883-4487-BE8B-06263E8AECC7}|1h lab.AppHost\\Core.csproj|solutionrelative:1h lab.apphost\\functions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Functions.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430 \u0421\u043F\u0438\u0440\u0438\u0434\u043E\u043D\u043E\u0432\u0430\\source\\repos\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\1h lab\\1h lab.AppHost\\Functions.cs",
+              "RelativeDocumentMoniker": "1h lab.AppHost\\Functions.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430 \u0421\u043F\u0438\u0440\u0438\u0434\u043E\u043D\u043E\u0432\u0430\\source\\repos\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\1h lab\\1h lab.AppHost\\Functions.cs",
+              "RelativeToolTip": "1h lab.AppHost\\Functions.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:49:10.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430 \u0421\u043F\u0438\u0440\u0438\u0434\u043E\u043D\u043E\u0432\u0430\\source\\repos\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\1h lab\\1h lab.AppHost\\Class.cs",
+              "RelativeDocumentMoniker": "1h lab.AppHost\\Class.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430 \u0421\u043F\u0438\u0440\u0438\u0434\u043E\u043D\u043E\u0432\u0430\\source\\repos\\3 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\1h lab\\1h lab.AppHost\\Class.cs",
+              "RelativeToolTip": "1h lab.AppHost\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:44:38.166Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
